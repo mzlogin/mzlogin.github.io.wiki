@@ -47,7 +47,7 @@ bad
 2. level 1 list item2
 ```
 
-or 
+bad
 
 ```
 1. level 1 list item1

@@ -6,8 +6,8 @@ good
 
 ```
 1. level 1 list item1
-    * level 2 list item1
-    * level 2 list item2
+   * level 2 list item1
+   * level 2 list item2
 2. level 1 list item2
 ```
 
@@ -26,12 +26,12 @@ good
 
 ```
 1. level 1 list item1
-    * level 2 list item1
+   * level 2 list item1
 
-        ```
-        some code here
-        ```
-    * level 2 list item2
+     ```
+     some code here
+     ```
+   * level 2 list item2
 2. level 1 list item2
 ```
 

@@ -1,4 +1,4 @@
-**Use [Ruby on Rails](http://rubyonrails.org/), [RubyInstaller](http://rubyinstaller.org/) will make more troubles.**
+**Use [Ruby on Rails](http://rubyonrails.org/)!!! Use [RubyInstaller](http://rubyinstaller.org/) will make more troubles.**
 
 ## Problems and Solutions
 

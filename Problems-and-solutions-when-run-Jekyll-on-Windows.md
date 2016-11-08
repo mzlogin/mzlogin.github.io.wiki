@@ -1,3 +1,5 @@
+**Use [Ruby on Rails](http://rubyonrails.org/), [RubyInstaller](http://rubyinstaller.org/) will make more troubles.**
+
 ## Problems and Solutions
 
 **Problem**
@@ -48,6 +50,18 @@ SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificat
 
 1. Download <https://curl.haxx.se/ca/cacert.pem>
 2. Add a environment variable SSL_CERT_FILE values `/path/to/cacert.pem`
+
+**Problem**
+
+When install redcarpet with native extension.
+
+```
+stdio.h:545: symbols not found __ms_vsnprintf
+```
+
+**Solution**
+
+Annotation line 545, add a line `return 0`.
 
 ## Reference
 

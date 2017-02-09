@@ -1,5 +1,7 @@
 Welcome to the mzlogin.github.io wiki!
 
+[[_TOC_]]
+
 ## Markdown Tips
 
 good

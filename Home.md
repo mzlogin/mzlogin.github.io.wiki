@@ -72,3 +72,17 @@ bad
 ```
 **你好：**世界
 ```
+
+good
+
+```
+{% raw %}
+{% site.author %}
+{% endraw %}
+```
+
+bad
+
+```
+{% site.author %}
+```

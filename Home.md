@@ -60,3 +60,15 @@ bad
     * level 2 list item2
 2. level 1 list item2
 ```
+
+good
+
+```
+**你好：** 世界
+```
+
+bad
+
+```
+**你好：**世界
+```

@@ -86,3 +86,15 @@ bad
 ```
 {% site.author %}
 ```
+
+good
+
+```
+[Context#startActivity(android.content.Intent, android.os.Bundle)](https://developer.android.com/reference/android/content/Context.html#startActivity(android.content.Intent,%20android.os.Bundle))
+```
+
+bad
+
+```
+[Context#startActivity(android.content.Intent, android.os.Bundle)](https://developer.android.com/reference/android/content/Context.html#startActivity(android.content.Intent, android.os.Bundle))
+```

@@ -81,6 +81,8 @@ good
 {% endraw %}
 ```
 
+ref <https://github.com/jekyll/jekyll/issues/6217>
+
 bad
 
 ```

@@ -73,15 +73,13 @@ bad
 **你好：**世界
 ```
 
-good
+good (ref <https://github.com/jekyll/jekyll/issues/6217>)
 
 ```
 {% raw %}
 {% site.author %}
 {% endraw %}
 ```
-
-ref <https://github.com/jekyll/jekyll/issues/6217>
 
 bad
 

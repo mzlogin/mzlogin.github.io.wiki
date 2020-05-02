@@ -6,4 +6,4 @@
 
 * <http://jch.penibelst.de/#restrictions>
 
-注意内嵌的 js 文件里，不要写 `//` 注释，去掉注释或用 `/* */`。
+注意 HTML 里内嵌的 js 中，不要写 `//` 注释，去掉注释或用 `/* */`。

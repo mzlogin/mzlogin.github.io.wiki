@@ -3,6 +3,10 @@
 * <https://github.com/Shopify/liquid/wiki/Liquid-for-Designers>
 * <https://liquid.bootcss.com/>
 
+### archives and tags using GitHub Action
+
+<https://github.com/kannansuresh/jekyll-blog-archive-workflow>
+
 ### Compress HTML in Jekyll
 
 * <http://jch.penibelst.de/#restrictions>

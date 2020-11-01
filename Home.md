@@ -81,6 +81,8 @@ good (ref <https://github.com/jekyll/jekyll/issues/6217>)
 {% endraw %}
 ```
 
+or add `render_with_liquid: false` in front matter, ref https://jekyllrb.com/docs/liquid/tags/
+
 bad
 
 ```

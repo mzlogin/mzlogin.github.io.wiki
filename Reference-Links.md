@@ -2,6 +2,7 @@
 
 * <https://github.com/Shopify/liquid/wiki/Liquid-for-Designers>
 * <https://liquid.bootcss.com/>
+* <https://blog.webjeda.com/jekyll-filters/>
 
 ### archives and tags using GitHub Action
 
